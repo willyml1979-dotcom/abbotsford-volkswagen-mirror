@@ -1,22 +1,24 @@
 {
   "dealership": "Abbotsford Volkswagen",
-  "generated_at": "2026-11-18T18:09:18",
-  "vehicle_count": 223,
+  "generated_at": "2026-12-10T10:46:46",
+  "vehicle_count": 245,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Acura RDX 2011 for salein Abbotsford",
-      "vin": "5J8TB1H24BA800611",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/81ea898a89c5.html",
-      "condition": "used"
-    },
     {
       "name": "Hyundai Santa Fe 2012 for salein Abbotsford",
       "vin": "5XYZG4AGXCG121719",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e9d8d9e54387.html",
       "condition": "used",
       "price": 3380.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Grand Caravan 2014 for salein Abbotsford",
+      "vin": "2C4RDGBG6ER371658",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e883725388ef.html",
+      "condition": "used",
+      "price": 6800.0,
       "price_currency": "CAD"
     },
     {
@@ -34,49 +36,27 @@
       "condition": "used"
     },
     {
-      "name": "Volkswagen Passat 2014 for salein Abbotsford",
-      "vin": "1VWCH7A33EC049073",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f6b14be386ca.html",
+      "name": "Volkswagen Jetta 2014 for salein Abbotsford",
+      "vin": "3VWDK7AJ6EM358216",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/36a61bffb27e.html",
       "condition": "used",
-      "price": 11890.0,
+      "price": 9750.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Wrangler 2015 for salein Abbotsford",
-      "vin": "1C4BJWEG4FL627998",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/43e1b5967e4d.html",
-      "condition": "used"
-    },
-    {
-      "name": "RAM 1500 2015 for salein Abbotsford",
-      "vin": "1C6RR7FTXFS693557",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/87f0654de245.html",
+      "name": "Audi A5 2015 for salein Abbotsford",
+      "vin": "WAUMFBFR0FA059017",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/752fc82c75c6.html",
       "condition": "used",
-      "price": 8800.0,
+      "price": 13480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Elantra 2016 for salein Abbotsford",
-      "vin": "5NPDH4AE1GH682363",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/a1eefc094cb6.html",
+      "name": "Chrysler 200 2015 for salein Abbotsford",
+      "vin": "1C3CCCBG0FN694107",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/a1a931a2b0b1.html",
       "condition": "used",
-      "price": 9890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Hyundai Elantra GT 2016 for salein Abbotsford",
-      "vin": "KMHD25LH0GU254266",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/cb0e0f839a3d.html",
-      "condition": "used",
-      "price": 6800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Jeep Renegade 2016 for salein Abbotsford",
-      "vin": "ZACCJBBT4GPD30595",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/5e39b6252e93.html",
-      "condition": "used",
-      "price": 10890.0,
+      "price": 5890.0,
       "price_currency": "CAD"
     },
     {
@@ -88,6 +68,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Golf R 2016 for salein Abbotsford",
+      "vin": "WVWLF7AU6GW122097",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/28590a561da3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Jetta 2016 for salein Abbotsford",
+      "vin": "3VW267AJ0GM283673",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0151a874230d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Passat 2016 for salein Abbotsford",
+      "vin": "1VWCS7A39GC023534",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/7ca13a27ba12.html",
+      "condition": "used"
+    },
+    {
       "name": "Volkswagen Tiguan 2016 for salein Abbotsford",
       "vin": "WVGJV7AX4GW587896",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/8806f733a0b6.html",
@@ -96,19 +94,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Compass 2017 for salein Abbotsford",
-      "vin": "3C4NJCBB5HT668491",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/3b9c87790755.html",
+      "name": "Buick Encore 2017 for salein Abbotsford",
+      "vin": "KL4CJCSB8HB020260",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/4ded9c396790.html",
       "condition": "used",
-      "price": 10890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Kia Sorento 2017 for salein Abbotsford",
-      "vin": "5XYPGDA37HG209476",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9615019b9a51.html",
-      "condition": "used",
-      "price": 9890.0,
+      "price": 11480.0,
       "price_currency": "CAD"
     },
     {
@@ -126,43 +116,49 @@
       "condition": "used"
     },
     {
-      "name": "Volkswagen Tiguan 2017 for salein Abbotsford",
-      "vin": "WVGNV7AX5HK032157",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f00d96d850cb.html",
+      "name": "Volkswagen Passat 2017 for salein Abbotsford",
+      "vin": "1VWBT7A35HC001749",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/910108ed59bd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chrysler 300 2018 for salein Abbotsford",
+      "vin": "2C3CCABG7JH285706",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/3439661e9abd.html",
       "condition": "used",
-      "price": 12890.0,
+      "price": 16780.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Sedona 2018 for salein Abbotsford",
-      "vin": "KNDMB5C11J6384852",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/75eef469f28a.html",
+      "name": "RAM 1500 2018 for salein Abbotsford",
+      "vin": "1C6RR7LMXJS290488",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/2aec66b829a9.html",
       "condition": "used",
-      "price": 12480.0,
+      "price": 22480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf 2018 for salein Abbotsford",
-      "vin": "3VWB17AU1JM289644",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/10a34ca50e30.html",
+      "name": "Audi RS 5 2019 for salein Abbotsford",
+      "vin": "WUACWCF57KA903522",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/5ab4acacbed3.html",
       "condition": "used",
-      "price": 10380.0,
+      "price": 36890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Dodge Grand Caravan 2019 for salein Abbotsford",
-      "vin": "2C4RDGBG8KR794382",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/54e70c3f12e6.html",
+      "name": "Ford Super Duty F-250 SRW 2019 for salein Abbotsford",
+      "vin": "1FT7W2BT7KEF44369",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/45939ca40840.html",
       "condition": "used",
-      "price": 16750.0,
+      "price": 44890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Escape 2019 for salein Abbotsford",
-      "vin": "1FMCU9HD0KUB68242",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9245a69904c4.html",
+      "name": "Honda CR-V 2019 for salein Abbotsford",
+      "vin": "2HKRW2H93KH108039",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0f4d705ce39d.html",
       "condition": "used",
-      "price": 6800.0,
+      "price": 24780.0,
       "price_currency": "CAD"
     },
     {
@@ -182,20 +178,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Cherokee 2019 for salein Abbotsford",
-      "vin": "1C4PJMBX7KD214816",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/02403b1000ee.html",
-      "condition": "used",
-      "price": 21890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "RAM 1500 Classic 2019 for salein Abbotsford",
-      "vin": "1C6RR7KT8KS599483",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/df7d1670289a.html",
-      "condition": "used",
-      "price": 26395.0,
-      "price_currency": "CAD"
+      "name": "Volkswagen Atlas 2019 for salein Abbotsford",
+      "vin": "1V2MR2CA8KC539165",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/665fd6b3d6b2.html",
+      "condition": "used"
     },
     {
       "name": "Volkswagen Beetle Convertible 2019 for salein Abbotsford",
@@ -204,6 +190,12 @@
       "condition": "used",
       "price": 31890.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf R 2019 for salein Abbotsford",
+      "vin": "WVWVA7AU1KW208451",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/35ea1b4b69fc.html",
+      "condition": "used"
     },
     {
       "name": "Volkswagen Jetta 2019 for salein Abbotsford",
@@ -219,6 +211,30 @@
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/3c5c4a7027b8.html",
       "condition": "used",
       "price": 15890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q5 2020 for salein Abbotsford",
+      "vin": "WA1BNAFY7L2063080",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/bbbdc4d32af8.html",
+      "condition": "used",
+      "price": 30480.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chrysler Pacifica 2020 for salein Abbotsford",
+      "vin": "2C4RC1GG2LR100912",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/ed269f127b0a.html",
+      "condition": "used",
+      "price": 26890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2020 for salein Abbotsford",
+      "vin": "1FMCU9H63LUC45950",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/6b80e3c812a5.html",
+      "condition": "used",
+      "price": 14890.0,
       "price_currency": "CAD"
     },
     {
@@ -238,12 +254,48 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Lincoln Nautilus 2020 for salein Abbotsford",
+      "vin": "2LMPJ8KP7LBL12629",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/dc94df3bab09.html",
+      "condition": "used",
+      "price": 24680.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2020 for salein Abbotsford",
+      "vin": "1C6SRFHMXLN259828",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/c6dbcf340a08.html",
+      "condition": "used",
+      "price": 39890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Tesla Model 3 2020 for salein Abbotsford",
+      "vin": "5YJ3E1EA2LF718922",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/d28c2b8be8ad.html",
+      "condition": "used",
+      "price": 20890.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Highlander 2020 for salein Abbotsford",
       "vin": "5TDBZRBH4LS520080",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/eef0391a9c8e.html",
       "condition": "used",
       "price": 24890.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2020 for salein Abbotsford",
+      "vin": "1V2ME2CA5LC218505",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0ff837a8bc98.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Jetta 2020 for salein Abbotsford",
+      "vin": "3VWEB7BU7LM015439",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/eafa9b3f9053.html",
+      "condition": "used"
     },
     {
       "name": "Ford Mustang Mach-E 2021 for salein Abbotsford",
@@ -254,9 +306,31 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2021 for salein Abbotsford",
+      "vin": "1GTU9BETXMZ322832",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/41d6fe1d544b.html",
+      "condition": "used",
+      "price": 37780.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 Classic 2021 for salein Abbotsford",
+      "vin": "1C6RR7FG5MS591616",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/15c0e95de18b.html",
+      "condition": "used",
+      "price": 31890.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Atlas 2021 for salein Abbotsford",
       "vin": "1V2BR2CA4MC551503",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e67ed9762244.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2021 for salein Abbotsford",
+      "vin": "1V2BE2CA9MC223506",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/bdc50350860b.html",
       "condition": "used"
     },
     {
@@ -268,10 +342,36 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Tiguan 2021 for salein Abbotsford",
+      "vin": "3VV4B7AX4MM057032",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/b59d60cff044.html",
+      "condition": "used"
+    },
+    {
+      "name": "Audi A3 SEDAN 2022 for salein Abbotsford",
+      "vin": "WAUGUCGY0NA047365",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/866272e8ecdc.html",
+      "condition": "used"
+    },
+    {
+      "name": "Audi E-tron 2022 for salein Abbotsford",
+      "vin": "WA13AAGE2NB035114",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/c6b4c5a94321.html",
+      "condition": "used"
+    },
+    {
       "name": "Audi Q4 E-tron 2022 for salein Abbotsford",
       "vin": "WA1L2AFZ0NP014248",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/7d19112d0a1b.html",
       "condition": "used"
+    },
+    {
+      "name": "Chevrolet Silverado 1500 2022 for salein Abbotsford",
+      "vin": "3GCUDEED9NG615499",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/801b2dc3fd09.html",
+      "condition": "used",
+      "price": 37480.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Chrysler 300 2022 for salein Abbotsford",
@@ -282,6 +382,88 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Genesis GV70 2022 for salein Abbotsford",
+      "vin": "KMUMCDTC5NU025317",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/c6ccc8898671.html",
+      "condition": "used",
+      "price": 39780.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson Hybrid 2022 for salein Abbotsford",
+      "vin": "KM8JCCA15NU076491",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/adb649453583.html",
+      "condition": "used",
+      "price": 18890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-30 2022 for salein Abbotsford",
+      "vin": "3MVDMBCL2NM411412",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f499b8494139.html",
+      "condition": "used",
+      "price": 25890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Tesla Model 3 2022 for salein Abbotsford",
+      "vin": "5YJ3E1EA7NF203997",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/5a93b1bacf15.html",
+      "condition": "used",
+      "price": 25480.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Tesla Model Y 2022 for salein Abbotsford",
+      "vin": "7SAYGDEF7NF567353",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/24602ba4fda1.html",
+      "condition": "used",
+      "price": 42890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas 2022 for salein Abbotsford",
+      "vin": "1V2BR2CA2NC560038",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0199800cc05d.html",
+      "condition": "used",
+      "price": 29161.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2022 for salein Abbotsford",
+      "vin": "1V2LC2CA5NC211123",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/cb3cf685c031.html",
+      "condition": "used",
+      "price": 29890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen ID.4 2022 for salein Abbotsford",
+      "vin": "WVGUNPE22NP064749",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9dbc21dd5a66.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Jetta 2022 for salein Abbotsford",
+      "vin": "3VWGM7BU2NM026032",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/07c923b090a1.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Passat 2022 for salein Abbotsford",
+      "vin": "1VWBA7A3XNC006897",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/66f7e26524a8.html",
+      "condition": "used",
+      "price": 21480.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q3 2023 for salein Abbotsford",
+      "vin": "WA1FECF39P1061229",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9f535ebc5768.html",
+      "condition": "used"
+    },
+    {
       "name": "Audi Q4 E-tron 2023 for salein Abbotsford",
       "vin": "WA1L2AFZ2PP011032",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/56f63dbde1db.html",
@@ -290,18 +472,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Audi Q8 2023 for salein Abbotsford",
-      "vin": "WA1DVBF16PD017784",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/1efb55afec7f.html",
+      "name": "Mitsubishi Outlander 2023 for salein Abbotsford",
+      "vin": "JA4J4UA89PZ608460",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/49da6a940144.html",
       "condition": "used",
-      "price": 44780.0,
+      "price": 29890.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "Dodge Durango 2023 for salein Abbotsford",
-      "vin": "1C4SDJCT9PC571729",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/370c184c2ea2.html",
-      "condition": "used"
     },
     {
       "name": "RAM 1500 2023 for salein Abbotsford",
@@ -312,11 +488,45 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Golf GTI 2023 for salein Abbotsford",
+      "vin": "WVWWA7CD6PW120178",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/fce3a987f265.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen ID.4 2023 for salein Abbotsford",
+      "vin": "1V26NPE84PC047252",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/c990cb62b943.html",
+      "condition": "used"
+    },
+    {
       "name": "Volkswagen Jetta 2023 for salein Abbotsford",
       "vin": "3VWEM7BU5PM013351",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/5d2d60f8e2da.html",
       "condition": "used",
       "price": 18780.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Taos 2023 for salein Abbotsford",
+      "vin": "3VVUX7B21PM352338",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/4faccb609dcb.html",
+      "condition": "used",
+      "price": 23780.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q4 E-tron 2024 for salein Abbotsford",
+      "vin": "WA1K2AFZXRP005848",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/df0d61394c47.html",
+      "condition": "used"
+    },
+    {
+      "name": "Hyundai IONIQ 5 2024 for salein Abbotsford",
+      "vin": "KM8KN4DE5RU302974",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/64c11237d1e0.html",
+      "condition": "used",
+      "price": 39890.0,
       "price_currency": "CAD"
     },
     {
@@ -349,6 +559,26 @@
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/d78d0643b51c.html",
       "condition": "used",
       "price": 42890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen ID.4 2024 for salein Abbotsford",
+      "vin": "1V2VRPE88RC013043",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/56fe0094a941.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Jetta 2024 for salein Abbotsford",
+      "vin": "3VWSM7BU8RM009266",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/6e35837490d2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Jetta GLI 2024 for salein Abbotsford",
+      "vin": "3VW9T7BUXRM077649",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/272d07fa3257.html",
+      "condition": "used",
+      "price": 30890.0,
       "price_currency": "CAD"
     },
     {
@@ -432,6 +662,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson Hybrid 2025 for salein Abbotsford",
+      "vin": "KM8JCDD12SU250269",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/6d5fdd38ee46.html",
+      "condition": "used",
+      "price": 37260.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Venue 2025 for salein Abbotsford",
       "vin": "KMHRC8A36SU364422",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f4f75b9193b6.html",
@@ -445,6 +683,14 @@
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/790a0904a38f.html",
       "condition": "used",
       "price": 33890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 4xe 2025 for salein Abbotsford",
+      "vin": "1C4RJYA60S8678189",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/185f53eed1fc.html",
+      "condition": "used",
+      "price": 46780.0,
       "price_currency": "CAD"
     },
     {
@@ -464,14 +710,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Sportage PHEV 2025 for salein Abbotsford",
-      "vin": "KNDPVDDH4S7234983",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0a857d2086da.html",
-      "condition": "used",
-      "price": 43890.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Nissan Kicks Play 2025 for salein Abbotsford",
       "vin": "3N1CP5CV6SL483290",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0a3cd29c949e.html",
@@ -486,11 +724,47 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Tesla Model Y 2025 for salein Abbotsford",
+      "vin": "7SAYGDEE0SF295439",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/db2b6ca69626.html",
+      "condition": "used",
+      "price": 54890.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Atlas 2025 for salein Abbotsford",
       "vin": "1V2FR2CAXSC535059",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/04d86a5d8f2d.html",
       "condition": "used",
       "price": 47480.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2025 for salein Abbotsford",
+      "vin": "1V2FE2CA1SC229623",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/3eff79ba1fc7.html",
+      "condition": "used",
+      "price": 44890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Golf R 2025 for salein Abbotsford",
+      "vin": "WVWKB7CD1SW251734",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/7a965ebd0609.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen ID.4 2025 for salein Abbotsford",
+      "vin": "1V2ASPE86SC000607",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/c6962fc64ef7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen ID. Buzz 2025 for salein Abbotsford",
+      "vin": "WVG6YVEB1SH023751",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9148f2da42dd.html",
+      "condition": "used",
+      "price": 60890.0,
       "price_currency": "CAD"
     },
     {
@@ -526,17 +800,21 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 3500 2026 for salein Abbotsford",
-      "vin": "3C63R3HL7TG222089",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f542fc164c75.html",
-      "condition": "used",
-      "price": 71700.0,
-      "price_currency": "CAD"
+      "name": "Volkswagen Golf R 2026 for salein Abbotsford",
+      "vin": "WVWKF7CD8TW165486",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/ebca08ac9125.html",
+      "condition": "used"
     },
     {
       "name": "Volkswagen Jetta GLI 2026 for salein Abbotsford",
       "vin": "3VW2M7BU6TM045223",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e370e175b7b6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Taos 2026 for salein Abbotsford",
+      "vin": "3VV2C7B2XTM030701",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9bffd9d85486.html",
       "condition": "used"
     },
     {
@@ -743,6 +1021,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2014 Dodge Grand Caravan Se | Third Rowin Abbotsford",
+      "vin": "2C4RDGBG6ER371658",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/02b0cc1729c3.html",
+      "year": 2014,
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "condition": "used",
+      "price": 6800.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2014 Hyundai Santa Fe Sportin Abbotsford",
       "vin": "5XYZUDLB5EG181033",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e37892805a06.html",
@@ -754,58 +1043,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Volkswagen Passat Highlinein Abbotsford",
-      "vin": "1VWCH7A33EC049073",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/dee097d3118e.html",
+      "name": "2014 Jeep Cherokee Northin Abbotsford",
+      "vin": "1C4PJMCS6EW284979",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/72f866ec5f07.html",
+      "year": 2014,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 11480.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Volkswagen Jetta Comfortlinein Abbotsford",
+      "vin": "3VWDK7AJ6EM358216",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/3cd8294e2365.html",
       "year": 2014,
       "make": "Volkswagen",
-      "model": "Passat",
+      "model": "Jetta",
       "condition": "used",
-      "price": 11890.0,
+      "price": 9750.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2015 RAM 1500 ST | BACKUP CAMERAin Abbotsford",
-      "vin": "1C6RR7FTXFS693557",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/2427ad47c167.html",
+      "name": "2015 Audi A5 Progressivin Abbotsford",
+      "vin": "WAUMFBFR0FA059017",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/25f88eaaa059.html",
       "year": 2015,
-      "make": "RAM",
-      "model": "1500",
+      "make": "Audi",
+      "model": "A5",
       "condition": "used",
-      "price": 8800.0,
+      "price": 13480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Hyundai Elantra GLin Abbotsford",
-      "vin": "5NPDH4AE1GH682363",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/88282dff1e9c.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Elantra",
+      "name": "2015 Chrysler 200 S | Navigation | Acin Abbotsford",
+      "vin": "1C3CCCBG0FN694107",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/be8ba26488a4.html",
+      "year": 2015,
+      "make": "Chrysler",
+      "model": "200 S",
       "condition": "used",
-      "price": 9890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Hyundai Elantra GT GLin Abbotsford",
-      "vin": "KMHD25LH0GU254266",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/83a101696349.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 6800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Jeep Renegade Northin Abbotsford",
-      "vin": "ZACCJBBT4GPD30595",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/b0b8ff11bc89.html",
-      "year": 2016,
-      "make": "Jeep",
-      "model": "Renegade",
-      "condition": "used",
-      "price": 10890.0,
+      "price": 5890.0,
       "price_currency": "CAD"
     },
     {
@@ -831,80 +1109,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Jeep Compass North | LEATHER SEATS | BACKUP CAMERAin Abbotsford",
-      "vin": "3C4NJCBB5HT668491",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/cb76fc0c9d3d.html",
+      "name": "2017 Buick Encore Essence | Heatedin Abbotsford",
+      "vin": "KL4CJCSB8HB020260",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/60e4088554ed.html",
       "year": 2017,
-      "make": "Jeep",
-      "model": "Compass",
+      "make": "Buick",
+      "model": "Encore",
       "condition": "used",
-      "price": 10890.0,
+      "price": 11480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Sorento LX-AWDin Abbotsford",
-      "vin": "5XYPGDA37HG209476",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/85c130579f1e.html",
+      "name": "2017 Porsche Cayenne Panoroof | Leatherin Abbotsford",
+      "vin": "WP1AA2A20HKA82615",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/b15147d9a962.html",
       "year": 2017,
-      "make": "Kia",
-      "model": "Sorento",
+      "make": "Porsche",
+      "model": "Cayenne",
       "condition": "used",
-      "price": 9890.0,
+      "price": 22890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Volkswagen Golf SportWagenin Abbotsford",
-      "vin": "3VWA17AU2HM515681",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/b9cf96b2b7ff.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 9890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Tiguan Wolfsburg Editionin Abbotsford",
-      "vin": "WVGNV7AX5HK032157",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/804ab6695ad1.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 12890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Kia Sedona LXin Abbotsford",
-      "vin": "KNDMB5C11J6384852",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f714807fdaf3.html",
+      "name": "2018 Chrysler 300 300s | Navigationin Abbotsford",
+      "vin": "2C3CCABG7JH285706",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/57f574352296.html",
       "year": 2018,
-      "make": "Kia",
-      "model": "Sedona LXin Abbotsford",
+      "make": "Chrysler",
+      "model": "300",
       "condition": "used",
-      "price": 12480.0,
+      "price": 16780.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Land Rover Land Rover Discovery Sport SE | MOONROOF | NAVIGATIONin Abbotsford",
+      "name": "2018 Land Rover Discovery Sport Se | Moonroofin Abbotsford",
       "vin": "SALCP2RX9JH745281",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/d76c9b5f7b5b.html",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/332114b9bbbf.html",
       "year": 2018,
       "make": "Land",
-      "model": "Rover Land Rover Discovery Sport SE",
+      "model": "Rover Discovery Sport Se",
       "condition": "used",
-      "price": 14890.0,
+      "price": 15890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 RAM 1500 ",
+      "name": "2018 RAM 1500 Outdoorsman | Dieselin Abbotsford",
       "vin": "1C6RR7LMXJS290488",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/2aec66b829a9.html",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/6437ab0f9460.html",
       "year": 2018,
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 26425.0,
+      "price": 22480.0,
       "price_currency": "CAD"
     },
     {
@@ -941,36 +1197,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Volkswagen Golf | BACKUP CAMERAin Abbotsford",
-      "vin": "3VWB17AU1JM289644",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/eaf342b595f2.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 10380.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Dodge Grand Caravan Canada Value Packagein Abbotsford",
-      "vin": "2C4RDGBG8KR794382",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/aac75806d721.html",
+      "name": "2019 Honda CR-V Touringin Abbotsford",
+      "vin": "2HKRW2H93KH108039",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e38403415129.html",
       "year": 2019,
-      "make": "Dodge",
-      "model": "Grand Caravan",
+      "make": "Honda",
+      "model": "CR-V",
       "condition": "used",
-      "price": 16750.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Ford Escape SELin Abbotsford",
-      "vin": "1FMCU9HD0KUB68242",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/8d2e23782c66.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 6800.0,
+      "price": 24780.0,
       "price_currency": "CAD"
     },
     {
@@ -985,14 +1219,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Jeep Cherokee Trailhawk Elitein Abbotsford",
-      "vin": "1C4PJMBX7KD214816",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/db5b8e200afc.html",
+      "name": "2019 Mazda3 Sport Gs | Heated Seatsin Abbotsford",
+      "vin": "JM1BPALM5K1120754",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/d580a1e80825.html",
       "year": 2019,
-      "make": "Jeep",
-      "model": "Cherokee",
+      "make": "Mazda3",
+      "model": "Sport Gs",
       "condition": "used",
-      "price": 25035.0,
+      "price": 22890.0,
       "price_currency": "CAD"
     },
     {
@@ -1004,17 +1238,6 @@
       "model": "Jetta",
       "condition": "used",
       "price": 14480.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Volkswagen Jetta Execlinein Abbotsford",
-      "vin": "3VWG57BU8KM242508",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/b99e7e94fc74.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 24040.0,
       "price_currency": "CAD"
     },
     {
@@ -1040,25 +1263,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Audi Q5 ",
-      "vin": "WA1BNAFY7L2063080",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/bbbdc4d32af8.html",
+      "name": "2020 Ford Escape Sel | Backup Camerain Abbotsford",
+      "vin": "1FMCU9H63LUC45950",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/7c4b4a211ff0.html",
       "year": 2020,
-      "make": "Audi",
-      "model": "Q5",
+      "make": "Ford",
+      "model": "Escape",
       "condition": "used",
-      "price": 32035.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Chrysler Pacifica ",
-      "vin": "2C4RC1GG2LR100912",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/ed269f127b0a.html",
-      "year": 2020,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 30625.0,
+      "price": 14890.0,
       "price_currency": "CAD"
     },
     {
@@ -1084,36 +1296,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Lexus RX ",
-      "vin": "2T2JZMDA4LC223149",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/65bf416f4b8b.html",
-      "year": 2020,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "used",
-      "price": 44425.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Lincoln Nautilus ",
+      "name": "2020 Lincoln Nautilus Reserve | Digitalin Abbotsford",
       "vin": "2LMPJ8KP7LBL12629",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/dc94df3bab09.html",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/bf65e6fada9b.html",
       "year": 2020,
       "make": "Lincoln",
       "model": "Nautilus",
       "condition": "used",
-      "price": 25625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 RAM 1500 ",
-      "vin": "1C6SRFHMXLN259828",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/c6dbcf340a08.html",
-      "year": 2020,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 47035.0,
+      "price": 24680.0,
       "price_currency": "CAD"
     },
     {
@@ -1128,72 +1318,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Tesla Model 3 ",
-      "vin": "5YJ3E1EA8LF715295",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/d28c2b8be8ad.html",
-      "year": 2020,
-      "make": "Tesla",
-      "model": "Model 3",
-      "condition": "used",
-      "price": 29895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 RAM 1500 Classic ",
-      "vin": "1C6RR7FG5MS591616",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/15c0e95de18b.html",
-      "year": 2021,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 36625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Tesla Model Y ",
-      "vin": "5YJYGDEE7MF267797",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/bd57e7e022ee.html",
-      "year": 2021,
-      "make": "Tesla",
-      "model": "Model Y",
-      "condition": "used",
-      "price": 34035.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Volkswagen Atlas Cross Sport ",
-      "vin": "1V2BC2CA7MC236874",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/bdc50350860b.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used",
-      "price": 30625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Volkswagen Jetta Comfortlinein Abbotsford",
-      "vin": "3VWC57BU4MM075310",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/849aff68aed8.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 19890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chevrolet Silverado 1500 ",
-      "vin": "3GCUDEED9NG615499",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/801b2dc3fd09.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 37035.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Chrysler 300 Touring L | LEATHER SEATS | BACKUP CAMERAin Abbotsford",
       "vin": "2C3CCADG7NH256547",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/e85b88c697e3.html",
@@ -1205,67 +1329,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Mazda CX-30 ",
-      "vin": "3MVDMBCL2NM411412",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f499b8494139.html",
+      "name": "2022 Hyundai Tucson Hybrid Ultimate | Digitalin Abbotsford",
+      "vin": "KM8JCCA15NU076491",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/2cb4eae83b98.html",
       "year": 2022,
-      "make": "Mazda",
-      "model": "CX-30",
+      "make": "Hyundai",
+      "model": "Tucson Hybrid",
       "condition": "used",
-      "price": 29035.0,
+      "price": 18890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 ",
-      "vin": "1C6SRFVT4NN464642",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/7191f7be8d2b.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 53140.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen Atlas ",
-      "vin": "1V2BR2CA2NC560038",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/0199800cc05d.html",
+      "name": "2022 Volkswagen Passat 2.0t Limited Editionin Abbotsford",
+      "vin": "1VWBA7A3XNC006897",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/6a0ac07232f8.html",
       "year": 2022,
       "make": "Volkswagen",
-      "model": "Atlas",
+      "model": "Passat",
       "condition": "used",
-      "price": 31540.0,
+      "price": 21480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Volkswagen Atlas Cross Sport ",
-      "vin": "1V2LC2CA5NC211123",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/cb3cf685c031.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used",
-      "price": 29725.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Volkswagen ID.4 ",
-      "vin": "WVGUNPE24NP072397",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/9dbc21dd5a66.html",
-      "year": 2022,
-      "make": "Volkswagen",
-      "model": "ID.4",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Volkswagen Taos Trendlinein Abbotsford",
+      "name": "2022 Volkswagen Taos 4motion Awdin Abbotsford",
       "vin": "3VVAX7B23NM081539",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/cb1e642c381b.html",
       "year": 2022,
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 24035.0,
+      "price": 21870.0,
       "price_currency": "CAD"
     },
     {
@@ -1324,17 +1417,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mitsubishi Outlander ",
-      "vin": "JA4J4UA89PZ608460",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/49da6a940144.html",
-      "year": 2023,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "used",
-      "price": 32725.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Toyota RAV4 ",
       "vin": "2T3RWRFV1PW158639",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/78b62f1b2814.html",
@@ -1368,14 +1450,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volkswagen Jetta Comfortline | LEATHERETTE | DIGITAL COCKPIT | PUSH TO STARTin Abbotsford",
-      "vin": "3VWEM7BU5PM013351",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/a2a9b385849f.html",
+      "name": "2023 Volkswagen Taos Comfortlinein Abbotsford",
+      "vin": "3VVUX7B21PM352338",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/f7df3ceb178d.html",
       "year": 2023,
       "make": "Volkswagen",
-      "model": "Jetta",
+      "model": "Taos",
       "condition": "used",
-      "price": 18780.0,
+      "price": 23780.0,
       "price_currency": "CAD"
     },
     {
@@ -1409,6 +1491,17 @@
       "model": "Q5",
       "condition": "new",
       "price": 39035.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Chevrolet Trax 1rs Sunroofin Abbotsford",
+      "vin": "KL77LGE26RC226741",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/044c5cee10e4.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 23480.0,
       "price_currency": "CAD"
     },
     {
@@ -1498,14 +1591,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volkswagen Taos | DIGITAL COCKPIT | LEATHERETTE SEATSin Abbotsford",
-      "vin": "3VVEX7B24RM062117",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/08d04c6471a9.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Taos",
+      "name": "2025 Chevrolet Trax Lt | Digital Cockpitin Abbotsford",
+      "vin": "KL77LHE28SC282272",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/2ed43ff4ff16.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Trax",
       "condition": "used",
-      "price": 21890.0,
+      "price": 23890.0,
       "price_currency": "CAD"
     },
     {
@@ -1542,14 +1635,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Jetta Trendline | HEATED SEATS | BACKUP CAMERAin Abbotsford",
-      "vin": "3VWCX7BU6SM080371",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/5978966e7a87.html",
+      "name": "2025 Nissan Kicks Play Sv | Cloth Seatsin Abbotsford",
+      "vin": "3N1CP5CV6SL483290",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/b84196b4f358.html",
       "year": 2025,
-      "make": "Volkswagen",
-      "model": "Jetta",
+      "make": "Nissan",
+      "model": "Kicks",
       "condition": "used",
-      "price": 22890.0,
+      "price": 19890.0,
       "price_currency": "CAD"
     },
     {
@@ -1572,17 +1665,6 @@
       "model": "3500",
       "condition": "new",
       "price": 74425.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Camry ",
-      "vin": "4T1DAACK8TU278381",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/d7c5ddb0c45a.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "used",
-      "price": 43925.0,
       "price_currency": "CAD"
     },
     {
