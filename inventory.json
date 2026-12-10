@@ -1,7 +1,7 @@
 {
   "dealership": "Abbotsford Volkswagen",
-  "generated_at": "2026-12-10T10:46:46",
-  "vehicle_count": 245,
+  "generated_at": "2026-12-10T10:53:12",
+  "vehicle_count": 252,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -882,6 +882,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Audi Q5 2024 for salein Abbotsford",
+      "vin": "WA1AAAFY1R2128344",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/4ee4824fec3d.html",
+      "condition": "new",
+      "price": 39480.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Golf GTI 2024 for salein Abbotsford",
       "vin": "WVWGA7CD1RW120029",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/d4ad25a9cd1d.html",
@@ -1002,11 +1010,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Tiguan 2025 for salein Abbotsford",
+      "vin": "3VVER7RM2SM035263",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/a68b3b99f17f.html",
+      "condition": "new",
+      "price": 35890.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 2026 for salein Abbotsford",
       "vin": "1C6SRFLP4TN291109",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/ca1bae0ff1d9.html",
       "condition": "new",
       "price": 59890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2026 for salein Abbotsford",
+      "vin": "3VVER7RM6TM010819",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/c79788ab50de.html",
+      "condition": "new",
+      "price": 34480.0,
       "price_currency": "CAD"
     },
     {
@@ -1483,17 +1507,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Audi Q5 ",
-      "vin": "WA1AAAFY1R2128344",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/4ee4824fec3d.html",
-      "year": 2024,
-      "make": "Audi",
-      "model": "Q5",
-      "condition": "new",
-      "price": 39035.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Chevrolet Trax 1rs Sunroofin Abbotsford",
       "vin": "KL77LGE26RC226741",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/used/044c5cee10e4.html",
@@ -1646,110 +1659,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Tiguan ",
-      "vin": "3VVER7RM4SM020764",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/a68b3b99f17f.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 39035.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500 ",
-      "vin": "3C63R3HL7TG222089",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/f542fc164c75.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 74425.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Atlas ",
+      "name": "2026 Volkswagen Atlasin Abbotsford",
       "vin": "1V2LN2CA5TC552156",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/892ecece1081.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Atlas",
+      "model": "Atlasin Abbotsford",
       "condition": "new",
-      "price": 53383.0,
+      "price": 55743.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Atlas Cross Sport ",
-      "vin": "1V2BC2CA6TC222589",
+      "name": "2026 Volkswagen Atlas Cross Sportin Abbotsford",
+      "vin": "1V2BC2CA2TC225098",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/0f3b8dac1004.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
+      "model": "Atlas",
       "condition": "new",
-      "price": 59783.0,
+      "price": 51643.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Golf GTI ",
-      "vin": "WVWRE7CD1TW255161",
+      "name": "2026 Volkswagen Golf GTIin Abbotsford",
+      "vin": "WVWNE7CD7TW269807",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/6bd9e83f837a.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Golf GTI",
+      "model": "Golf",
       "condition": "new",
-      "price": 45383.0,
+      "price": 41643.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Golf R ",
+      "name": "2026 Volkswagen Golf Rin Abbotsford",
       "vin": "WVWKF7CD0TW296184",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/04c6185e8ed5.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Golf R",
+      "model": "Golf",
       "condition": "new",
-      "price": 59183.0,
+      "price": 54343.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Jetta ",
-      "vin": "3VWCW7BU6TM033653",
+      "name": "2026 Volkswagen Jettain Abbotsford",
+      "vin": "3VWCW7BU4TM048037",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/3a05ac06152c.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new"
+      "model": "Jettain Abbotsford",
+      "condition": "new",
+      "price": 31343.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Volkswagen Jetta GLIin Abbotsford",
+      "vin": "3VW2M7BU6TM045223",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/259476e6dc19.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 38993.0,
+      "price": 39743.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Taos ",
+      "name": "2026 Volkswagen Taosin Abbotsford",
       "vin": "3VV8C7B21TM046232",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/29655906e196.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Taos",
+      "model": "Taosin Abbotsford",
       "condition": "new",
-      "price": 34808.0,
+      "price": 31568.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Tiguan ",
+      "name": "2026 Volkswagen Tiguanin Abbotsford",
       "vin": "3VVBR7RM4TM093430",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/ec5cdcfb63d1.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Tiguan",
+      "model": "Tiguanin Abbotsford",
       "condition": "new",
-      "price": 40724.0,
+      "price": 41493.0,
       "price_currency": "CAD"
     },
     {
@@ -2046,7 +2040,7 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new",
-      "price": 41233.0,
+      "price": 41483.0,
       "price_currency": "CAD"
     },
     {
@@ -2061,24 +2055,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volkswagen Tiguan ",
-      "vin": "3VVGR7RM4TM056884",
-      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/c79788ab50de.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new",
-      "price": 42625.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Volkswagen Atlas ",
-      "vin": "1V2D53DH9VC502689",
+      "name": "2027 Volkswagen Atlasin Abbotsford",
+      "vin": "1V2A53DH5VC513904",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/77639e6be815.html",
       "year": 2027,
       "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "new"
+      "model": "Atlasin Abbotsford",
+      "condition": "new",
+      "price": 58543.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Volkswagen GLI ",
@@ -2202,6 +2187,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Volkswagen Jetta Comfortlinein Abbotsford",
+      "vin": "3VWEW7BU5VM023899",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/f324f6157e0a.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 34183.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen Jetta GLIin Abbotsford",
       "vin": "3VW2M7BU3VM017964",
       "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/8665bfac1fa6.html",
@@ -2210,6 +2206,17 @@
       "model": "Jetta",
       "condition": "new",
       "price": 41033.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Jetta GLIin Abbotsford",
+      "vin": "3VW2M7BU2VM021312",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/9c2a1afdac2e.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 40033.0,
       "price_currency": "CAD"
     },
     {
@@ -2232,6 +2239,72 @@
       "model": "Taos",
       "condition": "new",
       "price": 34120.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Abbotsford",
+      "vin": "3VVUD7B21VM031910",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/1393c18773de.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40658.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Abbotsford",
+      "vin": "3VVUD7B24VM032307",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/7fc409746028.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40658.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Abbotsford",
+      "vin": "3VVUD7B2XVM032196",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/66cee680e086.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40658.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Trendlinein Abbotsford",
+      "vin": "3VV8D7B28VM031243",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/ee7483e2abaa.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 37058.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Abbotsford",
+      "vin": "3VVUD7B20VM032076",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/7c2907dbbad8.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40658.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Abbotsford",
+      "vin": "3VVUD7B27VM032334",
+      "url": "https://willyml1979-dotcom.github.io/abbotsford-volkswagen-mirror/new/79089d8bbe68.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40783.0,
       "price_currency": "CAD"
     }
   ]
